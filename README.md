@@ -6,7 +6,7 @@ Recount is a calm daily journal that turns a single line about your day into a w
 
 I wanted to journal at least one good thing that happened in my life every day but hated writing long paragraphs, so I built a tool that turns 1 sentence into a narrative.
 
-**[Visit Recount](https://recounted.vercel.app)**
+**[Visit Recount](https://recounts.net)**
 
 ---
 
@@ -185,7 +185,7 @@ The project focuses on:
 
 Try Recount directly in your browser:
 
-### [recounted.vercel.app](https://recounted.vercel.app)
+### [recounts.net](https://recounts.net)
 
 No installation or account required — write a line and watch the AI shape it into a story.
 
