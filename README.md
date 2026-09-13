@@ -1,28 +1,28 @@
-# ✦ Recount — Your past, in a story
+# ✦ Recounts — Your past, in a story
 
 > **Write one good thing. Watch your story grow.**
 
-Recount is a calm daily journal that turns a single line about your day into a warm, first-person story — so users can watch their past unfold instead of chasing productivity scores.
+Recounts is a calm daily journal that turns a single line about your day into a warm, first-person story — so users can watch their past unfold instead of chasing productivity scores.
 
 I wanted to journal at least one good thing that happened in my life every day but hated writing long paragraphs, so I built a tool that turns 1 sentence into a narrative.
 
-**[Visit Recount](https://recounts.net)**
+**[Visit Recounts](https://recounts.net)**
 
 ---
 
 ## Preview
 
-Recount was built around a simple idea: **journaling shouldn't feel like homework.**
+Recounts was built around a simple idea: **journaling shouldn't feel like homework.**
 
-Most productivity apps measure you, rank you, and make you feel behind. Recount does the opposite. You write one rough line about your day, and the app shapes it into a story worth keeping. No blank-page dread, no scoreboards — just a record of a life that actually happened.
+Most productivity apps measure you, rank you, and make you feel behind. Recounts does the opposite. You write one rough line about your day, and the app shapes it into a story worth keeping. No blank-page dread, no scoreboards — just a record of a life that actually happened.
 
 ---
 
-## Why Recount?
+## Why Recounts?
 
 A person spent years jumping between productivity apps, ending most weeks convinced nothing had been accomplished. Then one night, he wrote a single line about his day. The next night, another. A gentle streak formed on its own — and within a month, he had proof of progress he'd never seen before.
 
-Recount is that idea, shaped into software.
+Recounts is that idea, shaped into software.
 
 Need to remember what you did this month? It's already there — written as a story, not a spreadsheet.
 
@@ -72,7 +72,7 @@ A complete theme system in a warm amber-and-stone palette, with Fraunces and Int
 
 ### 📱 Responsive by design
 
-Recount works across desktop, tablet, and mobile — with a floating composer so you can write anywhere on the page.
+Recounts works across desktop, tablet, and mobile — with a floating composer so you can write anywhere on the page.
 
 ---
 
@@ -82,7 +82,7 @@ Recount works across desktop, tablet, and mobile — with a floating composer so
 
 "Went for the walk I kept postponing."
 
-### 02 — Recount shapes it
+### 02 — Recounts shapes it
 
 The AI expands it into a short, warm story with a title, faithful to what you wrote.
 
@@ -98,7 +98,7 @@ Sign in with a code to sync across devices, or keep it local. Your words stay yo
 
 ## Built for Calm
 
-Recount is designed around a few principles:
+Recounts is designed around a few principles:
 
 **Effortless input**
 One line is the minimum. A paragraph is welcome. Both belong in your story.
@@ -116,7 +116,7 @@ Your journal stays yours. Encrypted in transit, Row-Level Security at rest, and 
 
 ## Privacy-First Architecture
 
-Recount keeps your data safe at every layer:
+Recounts keeps your data safe at every layer:
 
 * No social logins, no third-party trackers
 * Guest entries never leave your browser until you sign in
@@ -153,7 +153,7 @@ Recount keeps your data safe at every layer:
 
 ## Design
 
-Recount follows a **warm, paper-like visual language** — soft stone backgrounds, amber accents, and editorial serif typography that feels like a book rather than an app.
+Recounts follows a **warm, paper-like visual language** — soft stone backgrounds, amber accents, and editorial serif typography that feels like a book rather than an app.
 
 ### Design Principles
 
@@ -167,7 +167,7 @@ The intention was to create something that feels like **a calm evening ritual** 
 
 ## Project Goals
 
-Recount was built to explore how much emotional warmth a utility app can carry.
+Recounts was built to explore how much emotional warmth a utility app can carry.
 
 The project focuses on:
 
@@ -183,7 +183,7 @@ The project focuses on:
 
 ## Live Demo
 
-Try Recount directly in your browser:
+Try Recounts directly in your browser:
 
 ### [recounts.net](https://recounts.net)
 
@@ -198,6 +198,6 @@ No installation or account required — write a line and watch the AI shape it i
 ---
 
 <p align="center">
-  <strong>Recount</strong><br>
+  <strong>Recounts</strong><br>
   Your past, in a story.
 </p>
